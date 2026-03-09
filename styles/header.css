@@ -37,3 +37,27 @@ header .container {
     align-items: center;
     gap: 8px;
 }
+
+@media (width <= 969px) {
+    header .container,
+    #profile {
+        display: grid;
+    }
+
+    header .container {
+        gap: 2rem;
+    }
+
+    #profile {
+        gap: 1rem;
+        
+        & img {
+            width: 120px;
+            height: 120px;
+        }
+    }
+
+    #profile h1 {
+        font-size: 1.5rem;
+    }
+}

@@ -10,3 +10,11 @@ main img {
     height: 286px;
     object-fit: cover;
 }
+
+@media (width <= 969px) {
+    main {
+        display: grid;
+        gap: 1rem;
+        justify-content: center;
+    }
+}

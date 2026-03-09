@@ -8,3 +8,27 @@ footer {
 footer span:nth-child(1) {
     margin-right: auto;
 }
+
+@media (width <= 969px) {
+    footer.container {
+        display: grid;
+        grid-template-areas: 
+        'header header'
+        'bottom1 bottom2';
+        gap: 1rem;
+    }
+
+    footer span:nth-child(1) {
+        grid-area: header;
+        display: block;
+        text-align: center;
+        width: 100%;
+    }
+    footer span:nth-child(2) {
+        grid-area: bottom1;
+    }
+    footer span:nth-child(3) {
+        grid-area: bottom2;
+        text-align: right;
+    }
+}
